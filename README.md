@@ -52,11 +52,32 @@ I care about software engineering, algorithm design, cloud and AI, and about ope
 
 ## 💼 Experience
 
-| Role | Where | When |
-|---|---|---|
-| **Graduate Research Assistant** | Universidad de los Andes | Dec 2026 – present |
-| **Software Engineer Intern** | Microsoft | Feb 2026 – Aug 2026 |
-| **Software Engineering Teaching Assistant** | Universidad de los Andes | Aug 2022 – Nov 2025 |
+<table align="center">
+  <thead>
+    <tr>
+      <th>Role</th>
+      <th>Where</th>
+      <th>When</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Graduate Research Assistant</strong></td>
+      <td>Universidad de los Andes</td>
+      <td>Dec 2026 – present</td>
+    </tr>
+    <tr>
+      <td><strong>Software Engineer Intern</strong></td>
+      <td>Microsoft</td>
+      <td>Feb 2026 – Aug 2026</td>
+    </tr>
+    <tr>
+      <td><strong>Software Engineering Teaching Assistant</strong></td>
+      <td>Universidad de los Andes</td>
+      <td>Aug 2022 – Nov 2025</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🧰 Tech stack
 
