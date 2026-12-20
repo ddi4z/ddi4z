@@ -53,12 +53,20 @@ I care about software engineering, algorithm design, cloud and AI, and about ope
 ## 🧰 Tech stack
 
 <div align="center">
-  <p><b>Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,cs,js,ts" alt="Languages"/>
-  <p><b>Frameworks</b></p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,dotnet,tailwind" alt="Frameworks"/>
-  <p><b>Cloud, data and tooling</b></p>
-  <img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,postgres,redis,git" alt="Cloud, data and tooling"/>
+  <table>
+    <tr>
+      <td><b>Languages</b></td>
+      <td><img src="https://skillicons.dev/icons?i=python,java,cpp,cs,js,ts" height="32" alt="python, java, cpp, cs, js, ts"/></td>
+    </tr>
+    <tr>
+      <td><b>Frameworks</b></td>
+      <td><img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,dotnet,tailwind" height="32" alt="react, nextjs, nestjs, dotnet, tailwind"/></td>
+    </tr>
+    <tr>
+      <td><b>Cloud, data and tooling</b></td>
+      <td><img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,postgres,redis,git" height="32" alt="azure, docker, kubernetes, postgres, redis, git"/></td>
+    </tr>
+  </table>
 </div>
 
 ## 🏅 Highlights
