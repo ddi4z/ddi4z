@@ -74,7 +74,7 @@ I care about software engineering, algorithm design, cloud and AI, and about ope
 - 🥇 **5th of 101** in my graduating class (GPA 4.55/5.00).
 - 💻 **ICPC** competitor: 21st nationally and 15th regionally in 2025, as Uniandes' only team.
 - 🎓 **Generación E – Excelencia** and **Beca Avanza** scholar.
-- ☁️ **Microsoft Certified:** Azure AI Cloud Developer Associate (AI-200).
+- ☁️ **Microsoft Certified:** Azure AI Cloud Developer (AI-200).
 
 ## 📫 Get in touch
 
