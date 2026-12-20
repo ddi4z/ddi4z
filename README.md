@@ -75,5 +75,5 @@ I care about software engineering, algorithm design, cloud and AI, and about ope
   <a href="https://discordapp.com/users/863839193208979516"><img alt="Discord" src="https://img.shields.io/badge/Discord-111a2e?style=for-the-badge&logo=discord&logoColor=22d3ee"/></a>
   <a href="https://twitter.com/dd14zm"><img alt="X" src="https://img.shields.io/badge/X-111a2e?style=for-the-badge&logo=x&logoColor=22d3ee"/></a>
   <br/><br/>
-  <i>Always happy to collaborate on open-source projects that make an impact.</i>
+  <i>Open to software engineering roles, research collaborations and open-source projects.</i>
 </div>
