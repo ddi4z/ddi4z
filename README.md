@@ -18,9 +18,9 @@
 
 ## 👋 About me
 
-I'm a **Systems and Computing Engineer** from Universidad de los Andes, now pursuing an **MSc in Systems and Computing Engineering** as a *Beca Avanza* scholar and graduate research assistant.
+I'm a Systems and Computing Engineer from Universidad de los Andes. I currently work as a Software Development Engineer at Ciel Ingeniería while pursuing an MSc in Systems and Computing Engineering as a Beca Avanza scholar and graduate research assistant at FLAGlab.
 
-Previously I was a **Software Engineer Intern at Microsoft**, and for over three years I was a teaching assistant helping **400+ students** learn algorithms, data structures, and web and mobile development.
+Previously I was a Software Engineer Intern at Microsoft, and for over three years I was a teaching assistant helping 400+ students learn algorithms, data structures, and web and mobile development.
 
 I care about software engineering, algorithm design, cloud and AI, and about open-source projects that make a real difference for people.
 
