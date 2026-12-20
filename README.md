@@ -6,7 +6,7 @@
   </picture>
 
   <p>
-    <i>Building useful software, from university tools used by thousands to AI-powered developer tooling.</i>
+    <i>I work at the intersection of software engineering, AI and algorithms, from full-stack products to ICPC contests.</i>
   </p>
 
   <a href="https://ddi4z.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111a2e?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJkM2VlIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwTTEyIDJhMTUgMTUgMCAwIDAgMCAyMCIvPjwvc3ZnPg%3D%3D"/></a>
